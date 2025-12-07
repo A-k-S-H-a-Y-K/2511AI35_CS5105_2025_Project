@@ -1,7 +1,7 @@
 # """
 # allocation.py — Core logic for exam seating arrangement generation (Refactored).
 # """
-
+#
 # import os
 # import math
 # import pandas as pd
@@ -9,7 +9,7 @@
 # # Make sure your utility file is actually named 'read_write_utils.py' or update this import
 # from read_write_utils import read_excel_file 
 # from attendance import build_attendance_pdf
-
+#
 # class ExamScheduler:
 #     def __init__(self, source_path, gap_size=0, layout_mode='Dense', result_dir='output', log_handler=None):
 #         self.src_excel = source_path
